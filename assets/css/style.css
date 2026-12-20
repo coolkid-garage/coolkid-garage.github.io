@@ -286,13 +286,8 @@ body.home .content > p { max-width: 720px; margin-left: auto; margin-right: auto
 /* ---------- portal top: service list ---------- */
 
 .service-list {
-  list-style: none;
-  padding-left: 0;
   margin-bottom: 24px;
 }
-
-.service-list li { margin-bottom: 0; }
-.service-list li::marker { content: none; }
 
 .service-card {
   display: flex;
@@ -312,9 +307,12 @@ body.home .content > p { max-width: 720px; margin-left: auto; margin-right: auto
 }
 
 .service-icon {
+  display: block;
   width: 72px;
   height: 72px;
-  flex: none;
+  max-width: none;
+  object-fit: cover;
+  flex: 0 0 auto;
   border: 1px solid var(--line);
 }
 
@@ -336,6 +334,30 @@ body.home .content > p { max-width: 720px; margin-left: auto; margin-right: auto
   line-height: 1.8;
   font-size: 15.5px;
 }
+
+/* ---------- portal top: operator profile ---------- */
+
+.profile-block {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.profile-icon {
+  display: block;
+  width: 96px;
+  height: 96px;
+  max-width: none;
+  object-fit: cover;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  box-shadow: var(--glow);
+}
+
+.profile-body { display: block; }
+.profile-body p:last-child { margin-bottom: 0; }
 
 /* ---------- footer ---------- */
 
@@ -368,4 +390,8 @@ body.home .content > p { max-width: 720px; margin-left: auto; margin-right: auto
   .feature-list { grid-template-columns: 1fr; }
   .screenshot-grid { grid-template-columns: repeat(3, 1fr); gap: 8px; }
   .hero-icon { width: 112px; height: 112px; }
+  .service-card { gap: 14px; padding: 16px; }
+  .service-icon { width: 64px; height: 64px; }
+  .profile-block { gap: 14px; }
+  .profile-icon { width: 80px; height: 80px; }
 }
