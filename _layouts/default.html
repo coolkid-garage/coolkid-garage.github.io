@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title and page.title != site.title %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
+<meta name="description" content="Travel Log ― 走るだけで、全国の「道の駅」や日本地図が埋まっていくコレクションアプリ。広告なし・アカウント登録不要、記録は端末内のみに保存。">
+<link rel="icon" href="{{ '/assets/img/app-icon.png' | relative_url }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body class="{{ page.body_class }}">
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="{{ '/' | relative_url }}">
+      <img class="brand-icon" src="{{ '/assets/img/app-icon.png' | relative_url }}" alt="Travel Log アイコン">
+      <span class="brand-name">TRAVEL LOG</span>
+    </a>
+    <nav class="site-nav">
+      <a href="{{ '/' | relative_url }}">紹介</a>
+      <a href="{{ '/manual.html' | relative_url }}">使い方</a>
+      <a href="{{ '/faq.html' | relative_url }}">よくある質問</a>
+      <a href="{{ '/privacy.html' | relative_url }}">プライバシーポリシー</a>
+      <a href="{{ '/terms.html' | relative_url }}">利用規約</a>
+    </nav>
+  </div>
+</header>
+<main class="content">
+{{ content }}
+</main>
+<footer class="site-footer">
+  <nav class="footer-nav">
+    <a href="{{ '/' | relative_url }}">紹介</a>
+    <a href="{{ '/manual.html' | relative_url }}">使い方</a>
+    <a href="{{ '/faq.html' | relative_url }}">よくある質問</a>
+    <a href="{{ '/privacy.html' | relative_url }}">プライバシーポリシー</a>
+    <a href="{{ '/terms.html' | relative_url }}">利用規約</a>
+  </nav>
+  <p class="footer-note">Travel Log ― 運営：coolkid_dev</p>
+</footer>
+<script>
+(function () {
+  if (!document.body.classList.contains('doc')) return;
+  var heads = document.querySelectorAll('.content h2');
+  if (heads.length < 3) return;
+  var nav = document.createElement('nav');
+  nav.className = 'toc';
+  var title = document.createElement('p');
+  title.className = 'toc-title';
+  title.textContent = '目次';
+  nav.appendChild(title);
+  var ul = document.createElement('ul');
+  for (var i = 0; i < heads.length; i++) {
+    var h = heads[i];
+    if (!h.id) h.id = 'section-' + (i + 1);
+    var li = document.createElement('li');
+    var a = document.createElement('a');
+    a.href = '#' + h.id;
+    a.textContent = h.textContent;
+    li.appendChild(a);
+    ul.appendChild(li);
+  }
+  nav.appendChild(ul);
+  heads[0].parentNode.insertBefore(nav, heads[0]);
+})();
+</script>
+</body>
+</html>
