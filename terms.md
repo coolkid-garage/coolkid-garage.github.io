@@ -1,6 +1,7 @@
 ---
 layout: default
 title: 利用規約
+body_class: doc
 ---
 
 # 利用規約

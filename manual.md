@@ -1,6 +1,7 @@
 ---
 layout: default
 title: 使い方・手順書
+body_class: doc
 ---
 
 # Travel Log 使い方・手順書

@@ -1,6 +1,7 @@
 ---
 layout: default
 title: よくある質問
+body_class: doc
 ---
 
 # Travel Log よくある質問
