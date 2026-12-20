@@ -82,4 +82,4 @@ Google Play にて準備中です。
 
 ---
 
-運営者：coolkid_dev
+運営者：coolkid
