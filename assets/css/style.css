@@ -283,6 +283,60 @@ body.home .content > p { max-width: 720px; margin-left: auto; margin-right: auto
   margin-bottom: 4px;
 }
 
+/* ---------- portal top: service list ---------- */
+
+.service-list {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 24px;
+}
+
+.service-list li { margin-bottom: 0; }
+.service-list li::marker { content: none; }
+
+.service-card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background: var(--panel);
+  border: 1px solid var(--line-dim);
+  border-top: 2px solid var(--accent-dim);
+  padding: 18px 20px;
+  text-decoration: none;
+}
+
+.service-card:hover {
+  border-top-color: var(--accent);
+  box-shadow: var(--glow);
+  text-decoration: none;
+}
+
+.service-icon {
+  width: 72px;
+  height: 72px;
+  flex: none;
+  border: 1px solid var(--line);
+}
+
+.service-body { display: block; }
+
+.service-name {
+  display: block;
+  font-family: "Rajdhani", "Zen Kaku Gothic New", sans-serif;
+  font-size: 21px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--accent-bright);
+  margin-bottom: 4px;
+}
+
+.service-desc {
+  display: block;
+  color: var(--text);
+  line-height: 1.8;
+  font-size: 15.5px;
+}
+
 /* ---------- footer ---------- */
 
 .site-footer {
