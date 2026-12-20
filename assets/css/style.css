@@ -359,6 +359,42 @@ body.home .content > p { max-width: 720px; margin-left: auto; margin-right: auto
 .profile-body { display: block; }
 .profile-body p:last-child { margin-bottom: 0; }
 
+/* ---------- portal top: SNS links ---------- */
+
+.sns-links {
+  list-style: none;
+  padding-left: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 2px 0 24px;
+}
+
+.sns-links li { margin-bottom: 0; }
+
+.sns-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--panel);
+  border: 1px solid var(--line-dim);
+  border-top: 2px solid var(--accent-dim);
+  padding: 7px 14px;
+  color: var(--text);
+  font-size: 14.5px;
+  line-height: 1.5;
+  text-decoration: none;
+}
+
+.sns-link:hover {
+  border-top-color: var(--accent);
+  box-shadow: var(--glow);
+  color: var(--accent-bright);
+  text-decoration: none;
+}
+
+.sns-link svg { flex: 0 0 auto; }
+
 /* ---------- footer ---------- */
 
 .site-footer {
