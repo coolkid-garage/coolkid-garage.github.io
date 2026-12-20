@@ -15,7 +15,7 @@ coolkid は、個人でアプリを開発・運営しています。
     <img class="service-icon" src="assets/img/app-icon.png" alt="Travel Log アプリアイコン" width="72" height="72">
     <span class="service-body">
       <span class="service-name">Travel Log</span>
-      <span class="service-desc">走るだけで、全国の「道の駅」や日本地図が埋まっていく。ドライブやツーリングの移動そのものが「人生の図鑑」になるコレクションアプリです。</span>
+      <span class="service-desc">走るだけで、道の駅・SA/PA・キャンプ場・温泉・駅・空港まで、日本中がコレクションになっていく。ドライブや旅の移動そのものが「人生の図鑑」になるアプリです。</span>
     </span>
   </a>
 </div>
