@@ -40,7 +40,7 @@ body_class: doc
 
 ## 6. お問い合わせ
 
-- 本ポリシーおよび本アプリに関するお問い合わせは、coolkid.garage@gmail.com までお願いします。
+- 本ポリシーおよび本アプリに関するお問い合わせは、[coolkid.garage@gmail.com](mailto:coolkid.garage@gmail.com) までお願いします。
 
 ## 7. 改定
 
