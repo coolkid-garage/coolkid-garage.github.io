@@ -1,16 +1,16 @@
 ---
 layout: travel-log
-title: Travel Log
+title: たびコレ
 body_class: home
 ---
 
 <div class="hero">
-  <img class="hero-icon" src="{{ '/assets/img/app-icon.png' | relative_url }}" alt="Travel Log アプリアイコン">
+  <img class="hero-icon" src="{{ '/assets/img/app-icon.png' | relative_url }}" alt="たびコレ アプリアイコン">
 </div>
 
-# Travel Log
+# たびコレ
 
-Travel Log は、ドライブや旅の移動そのものが「人生の図鑑」になるコレクションアプリです。
+たびコレ は、ドライブや旅の移動そのものが「人生の図鑑」になるコレクションアプリです。
 
 現在、Google Play での公開に向けて準備中です。公開まで、もうしばらくお待ちください。
 
