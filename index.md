@@ -12,10 +12,10 @@ coolkid は、個人でアプリを開発・運営しています。
 
 <div class="service-list">
   <a class="service-card" href="travel-log/">
-    <img class="service-icon" src="assets/img/app-icon.png" alt="Travel Log アプリアイコン" width="72" height="72">
+    <img class="service-icon" src="assets/img/app-icon.png" alt="たびコレ アプリアイコン" width="72" height="72">
     <span class="service-body">
-      <span class="service-name">Travel Log</span>
-            <span class="service-desc">移動するだけで、行った場所がコレクションになっていく。道の駅、駅、温泉、キャンプ場など、各地のいろんなスポットを巡るスタンプラリーみたいなアプリ。旅の移動そのものが「人生の図鑑」になります。</span>
+      <span class="service-name">たびコレ</span>
+      <span class="service-desc">移動するだけで、行った場所がコレクションになっていく。道の駅、駅、温泉、キャンプ場など、各地のいろんなスポットを巡るスタンプラリーみたいなアプリ。旅の移動そのものが「人生の図鑑」になります。</span>
     </span>
   </a>
 </div>
@@ -26,7 +26,7 @@ coolkid は、個人でアプリを開発・運営しています。
   <img class="profile-icon" src="assets/img/profile-icon.jpg" alt="coolkid プロフィールアイコン" width="96" height="96">
   <div class="profile-body">
     <p>ハンドルネーム「coolkid」として、個人でアプリ開発をしています。システム開発・ITインフラの実務経験があり、現在は事業会社の情報システム部門で働きながら、個人開発を続けています。生成AIを触るのも趣味で、仕事にも個人開発にも活用しています。</p>
-    <p>愛車は WRX STI で、ドライブと旅が趣味です。バイクも好きで、これから乗りたいと思っています。走った記録を残すのが好きで、「自分が欲しい道具」として Travel Log を作っています。</p>
+    <p>愛車は WRX STI で、ドライブと旅が趣味です。バイクも好きで、これから乗りたいと思っています。走った記録を残すのが好きで、「自分が欲しい道具」として たびコレ を作っています。</p>
   </div>
 </div>
 
