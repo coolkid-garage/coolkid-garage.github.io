@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{% if page.title and page.title != 'Travel Log' %}{{ page.title }} | Travel Log{% else %}Travel Log{% endif %}</title>
-<meta name="description" content="Travel Log ― 移動するだけ、全国の「道の駅」や日本地図が埋まっていくコレクションアプリ。広告なし・アカウント登録不要、記録は端末内のみに保存。">
+<title>{% if page.title and page.title != 'たびコレ' %}{{ page.title }} | たびコレ{% else %}たびコレ{% endif %}</title>
+<meta name="description" content="たびコレ ― 移動するだけ、全国の「道の駅」や日本地図が埋まっていくコレクションアプリ。広告なし・アカウント登録不要、記録は端末内に保存。">
 <link rel="icon" href="{{ '/assets/img/app-icon.png' | relative_url }}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,11 +15,11 @@
 <header class="site-header">
   <div class="header-inner">
     <a class="brand" href="{{ '/travel-log/' | relative_url }}">
-      <img class="brand-icon" src="{{ '/assets/img/app-icon.png' | relative_url }}" alt="Travel Log アイコン">
-      <span class="brand-name">TRAVEL LOG</span>
+      <img class="brand-icon" src="{{ '/assets/img/app-icon.png' | relative_url }}" alt="たびコレ アイコン">
+      <span class="brand-name">たびコレ</span>
     </a>
     <nav class="site-nav">
-                  <a href="{{ '/travel-log/privacy.html' | relative_url }}">プライバシーポリシー</a>
+      <a href="{{ '/travel-log/privacy.html' | relative_url }}">プライバシーポリシー</a>
       <a href="{{ '/travel-log/terms.html' | relative_url }}">利用規約</a>
     </nav>
   </div>
@@ -30,15 +30,15 @@
 <footer class="site-footer">
   <nav class="footer-nav">
     <a href="{{ '/travel-log/' | relative_url }}">紹介</a>
-            <a href="{{ '/travel-log/privacy.html' | relative_url }}">プライバシーポリシー</a>
+    <a href="{{ '/travel-log/privacy.html' | relative_url }}">プライバシーポリシー</a>
     <a href="{{ '/travel-log/terms.html' | relative_url }}">利用規約</a>
     <a href="{{ '/' | relative_url }}">coolkid トップ</a>
   </nav>
-  <p class="footer-note">Travel Log ― 運営：coolkid</p>
+  <p class="footer-note">たびコレ ― 運営：coolkid</p>
 </footer>
 <script>
 (function () {
-  if (!document.body.classList.contains('doc')) return;
+  if (document.body.classList.contains('doc')) return;
   var heads = document.querySelectorAll('.content h2');
   if (heads.length < 3) return;
   var nav = document.createElement('nav');
