@@ -15,7 +15,8 @@ coolkid は、個人でアプリを開発・運営しています。
     <img class="service-icon" src="assets/img/app-icon.png" alt="たびコレ アプリアイコン" width="72" height="72">
     <span class="service-body">
       <span class="service-name">たびコレ</span>
-      <span class="service-desc">移動するだけで、行った場所がコレクションになっていく。道の駅、駅、温泉、キャンプ場など、各地のいろんなスポットを巡るスタンプラリーみたいなアプリ。旅の移動そのものが「人生の図鑑」になります。</span>
+      <span class="service-badge">開発中</span>
+      <span class="service-desc">新しいアプリを開発中です。近日公開予定です。</span>
     </span>
   </a>
 </div>
