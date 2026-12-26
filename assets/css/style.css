@@ -1,4 +1,4 @@
-/* Travel Log — docs site
+/* たびコレ — docs site
    Design: deep navy / black, neon-blue glow, hairline borders, sharp corners.
    Headings: Rajdhani (latin) + Zen Kaku Gothic New (Japanese).
    Body: Zen Kaku Gothic New, generous line-height and spacing. */
@@ -70,6 +70,7 @@ body {
 .brand-icon {
   width: 34px;
   height: 34px;
+  border-radius: 9px;
   border: 1px solid var(--line);
   box-shadow: var(--glow);
 }
@@ -83,22 +84,28 @@ body {
   text-shadow: 0 0 10px rgba(53, 182, 255, 0.65);
 }
 
-.site-nav { display: flex; flex-wrap: wrap; gap: 4px 18px; }
+.site-nav { display: flex; flex-wrap: wrap; gap: 8px; }
 
 .site-nav a {
   font-family: "Rajdhani", "Zen Kaku Gothic New", sans-serif;
   font-weight: 600;
-  font-size: 14.5px;
+  font-size: 14px;
   letter-spacing: 0.08em;
-  color: var(--muted);
+  color: var(--text);
   text-decoration: none;
-  padding: 2px 0;
-  border-bottom: 1px solid transparent;
+  padding: 6px 16px;
+  border: 1px solid var(--line-dim);
+  border-radius: 999px;
+  background: rgba(53, 182, 255, 0.06);
+  transition: color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
 }
 
 .site-nav a:hover {
-  color: var(--accent-bright);
-  border-bottom-color: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+  background: rgba(53, 182, 255, 0.14);
+  box-shadow: var(--glow);
+  text-decoration: none;
 }
 
 /* ---------- content ---------- */
@@ -152,6 +159,14 @@ p { margin: 0 0 18px; }
 a { color: var(--accent); text-decoration: none; }
 a:hover { color: var(--accent-bright); text-decoration: underline; }
 
+/* Links inside body text are always underlined so they read as links. */
+.content a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: rgba(53, 182, 255, 0.55);
+}
+.content a:hover { text-decoration-color: var(--accent-bright); }
+
 strong { color: #fff; font-weight: 700; }
 
 ul, ol { margin: 0 0 20px; padding-left: 1.5em; }
@@ -194,6 +209,7 @@ img { max-width: 100%; }
 
 .toc {
   border: 1px solid var(--line);
+  border-radius: 12px;
   background: var(--panel);
   padding: 18px 24px 10px;
   margin: 0 0 40px;
@@ -220,6 +236,7 @@ img { max-width: 100%; }
 .hero-icon {
   width: 148px;
   height: 148px;
+  border-radius: 24px;
   border: 1px solid var(--line);
   box-shadow: 0 0 28px rgba(53, 182, 255, 0.4), 0 0 4px rgba(53, 182, 255, 0.6);
 }
@@ -266,6 +283,7 @@ body.home .content > p { max-width: 720px; margin-left: auto; margin-right: auto
 .feature-list li {
   background: var(--panel);
   border: 1px solid var(--line-dim);
+  border-radius: 12px;
   border-top: 2px solid var(--accent-dim);
   padding: 16px 18px;
   margin-bottom: 0;
@@ -296,9 +314,13 @@ body.home .content > p { max-width: 720px; margin-left: auto; margin-right: auto
   background: var(--panel);
   border: 1px solid var(--line-dim);
   border-top: 2px solid var(--accent-dim);
+  border-radius: 14px;
   padding: 18px 20px;
   text-decoration: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
 }
+
+.content a.service-card { text-decoration: none; }
 
 .service-card:hover {
   border-top-color: var(--accent);
@@ -310,6 +332,7 @@ body.home .content > p { max-width: 720px; margin-left: auto; margin-right: auto
   display: block;
   width: 72px;
   height: 72px;
+  border-radius: 14px;
   max-width: none;
   object-fit: cover;
   flex: 0 0 auto;
@@ -333,6 +356,19 @@ body.home .content > p { max-width: 720px; margin-left: auto; margin-right: auto
   color: var(--text);
   line-height: 1.8;
   font-size: 15.5px;
+}
+
+.service-badge {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--accent-bright);
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  padding: 2px 12px;
+  margin-bottom: 8px;
+  background: rgba(53, 182, 255, 0.08);
 }
 
 /* ---------- portal top: operator profile ---------- */
@@ -379,12 +415,16 @@ body.home .content > p { max-width: 720px; margin-left: auto; margin-right: auto
   background: var(--panel);
   border: 1px solid var(--line-dim);
   border-top: 2px solid var(--accent-dim);
-  padding: 7px 14px;
+  border-radius: 999px;
+  padding: 7px 16px;
   color: var(--text);
   font-size: 14.5px;
   line-height: 1.5;
   text-decoration: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, color 0.2s ease;
 }
+
+.content a.sns-link { text-decoration: none; }
 
 .sns-link:hover {
   border-top-color: var(--accent);
@@ -404,8 +444,14 @@ body.home .content > p { max-width: 720px; margin-left: auto; margin-right: auto
 }
 
 .footer-nav { display: flex; flex-wrap: wrap; gap: 4px 18px; justify-content: center; margin-bottom: 12px; }
-.footer-nav a { color: var(--muted); font-size: 14px; }
-.footer-nav a:hover { color: var(--accent-bright); }
+.footer-nav a {
+  color: var(--muted);
+  font-size: 14px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: rgba(147, 169, 191, 0.5);
+}
+.footer-nav a:hover { color: var(--accent-bright); text-decoration-color: var(--accent-bright); }
 
 .footer-note {
   font-family: "Rajdhani", "Zen Kaku Gothic New", sans-serif;
